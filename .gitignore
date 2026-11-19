@@ -1,0 +1,17 @@
+# Private files: never upload company names, contacts or notes
+*PRIVATE*
+*private*
+*-notes.md
+*tracker*
+
+# Macro-enabled working copies (the public repo ships .xlsx + .bas instead)
+*.xlsm
+
+# Excel / Office temp and lock files
+~$*
+*.tmp
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
