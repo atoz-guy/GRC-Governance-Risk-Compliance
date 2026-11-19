@@ -20,6 +20,10 @@ Design rules used across all projects:
 - **Honest scoring.** Scores follow the framework's actual rules (for example, CMMC Level 1 has no partial credit).
 - **Works anywhere.** Standard Excel formulas only, no add-ins; executive summaries print as exactly 2 pages.
 
+## Related
+
+- [GRC-Governance-Risk-Compliance](https://github.com/atoz-guy/GRC-Governance-Risk-Compliance): my GRC learning path and healthcare GRC work.
+
 ## Disclaimer
 
 All client names, people and findings in these files are fictional. These are readiness and self-assessment tools, not official certifications or audits.
