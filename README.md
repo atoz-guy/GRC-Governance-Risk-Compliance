@@ -1,6 +1,6 @@
 # GRC Portfolio
 
-Practical governance, risk and compliance tools built in Excel: the kind a consultant can open on a client call and use right away. Each project ships with a working workbook filled with **fictional sample data**, a sample 2-page executive summary, and screenshots.
+Practical governance, risk and compliance tools built in Excel: the kind a consultant can open on a client call and use right away. Each project ships with a working workbook filled with **fictional sample data**, a sample 2-page executive summary, and screenshots. 
 
 | Project | What it does | Frameworks |
 |---|---|---|
