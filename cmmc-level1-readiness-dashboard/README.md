@@ -8,7 +8,7 @@ A lightweight Excel tool for running a **15-minute CMMC Level 1 scoping call** w
 
 Small businesses that handle Federal Contract Information (FCI) must meet CMMC Level 1 and affirm it every year in SPRS. Most owners don't know where they stand, and the official guidance is written for compliance professionals, not for a 20-person machine shop.
 
-## What's in the workbook
+## What's in the workbook 
 
 | Tab | Purpose |
 |---|---|
