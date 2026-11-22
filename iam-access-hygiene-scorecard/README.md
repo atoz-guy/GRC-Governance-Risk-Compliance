@@ -6,7 +6,7 @@ An Excel assessment toolkit for the **pre-migration scoping phase** of a utility
 
 ## The problem
 
-Utilities moving from on-prem systems to platforms like SAP RISE on AWS carry years of identity debt with them: shared vendor integration users, standing admin rights, service accounts nobody owns, and APIs exposed straight from app servers. If those aren't fixed before cutover, they get copied into the new environment.
+Utilities moving from on-prem systems to platforms like SAP RISE on AWS carry years of identity debt with them: shared vendor integration users, standing admin rights, service accounts nobody owns, and APIs exposed straight from app servers. If those aren't fixed before cutover, they get copied into the new environment. 
 
 ## What's in the workbook
 
