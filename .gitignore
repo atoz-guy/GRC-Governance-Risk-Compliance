@@ -7,7 +7,7 @@
 # Macro-enabled working copies (the public repo ships .xlsx + .bas instead)
 *.xlsm
 
-# Excel / Office temp and lock files
+# Excel / Office temp and lock files 
 ~$*
 *.tmp
 
