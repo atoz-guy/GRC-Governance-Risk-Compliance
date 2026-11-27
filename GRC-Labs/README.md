@@ -45,4 +45,4 @@ That's why I learn policy as code first: it plugs into whichever platform a comp
 
 ---
 
-Risk scores use my [risk matrix](Analysis-After-It-Happens/risk-matrix.md) and the [risk scoring script](https://github.com/atoz-guy/Python-Automation-Lab) I wrote in Python.
+Risk scores use my [risk matrix](Analysis-After-It-Happens/risk-matrix.md) and the [risk scoring script](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/tools/Python-Automation-Lab) I wrote in Python.

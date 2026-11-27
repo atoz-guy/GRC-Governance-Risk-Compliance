@@ -74,17 +74,25 @@ Getting the data right. Cleaning up records with SQL and pandas isn't exciting. 
 
 ---
 
-## Projects
+## In this repo
+
+| Folder | What it shows |
+|---|---|
+| [GRC-Tools](GRC-Tools/) | Excel GRC tools: CMMC Level 1 readiness dashboard and IAM & API access hygiene scorecard, each with a 2-page executive summary |
+| [GRC-Labs](GRC-Labs/) | A credential phishing investigation (after it happens) and policy-as-code labs (before it happens) |
+| [Healthcare-GRC](Healthcare-GRC/) | HIPAA-focused control mapping and healthcare GRC plan |
+| [Pathway.md](Pathway.md) | My GRC learning path |
+
+## Related work in my other repos
 
 | Project | What it shows |
 |---|---|
-| [grc-portfolio](https://github.com/atoz-guy/grc-portfolio) | Excel GRC tools: CMMC Level 1 readiness dashboard and IAM & API access hygiene scorecard, each with a 2-page executive summary |
-| [Python-Automation-Lab](https://github.com/atoz-guy/Python-Automation-Lab) | GRC audit and ticket logger written in Python |
+| [Python-Automation-Lab](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/tools/Python-Automation-Lab) | GRC audit and ticket logger written in Python |
 | [Microsoft 365 labs](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/Cloud-Security-Labs/M365) | Purview DLP, sensitivity labels, Compliance Manager, retention, Entra |
 | [Azure labs](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/Cloud-Security-Labs/Azure) | AZ-104: RBAC, subscriptions, hub-and-spoke networking |
 | [Forward-Deployed-Identity-Security](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/Forward-Deployed-Identity-Security) | Work in progress: CyberArk PAM, Entra and ServiceNow integration |
 | [ServiceNow](https://github.com/atoz-guy/ServiceNow) | ServiceNow projects tied to my certifications |
-| [Cybersecurity-Technical-Portfolio](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio) | SOC labs plus GRC-Labs: a credential phishing investigation (after it happens) and policy-as-code labs (before it happens) |
+| [SOC-Defensive-Labs](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/SOC-Defensive-Labs) | The technical SOC investigations behind my GRC-Labs |
 
 ---
 

@@ -22,7 +22,7 @@ Design rules used across all projects:
 
 ## Related
 
-- [GRC-Governance-Risk-Compliance](https://github.com/atoz-guy/GRC-Governance-Risk-Compliance): my GRC learning path and healthcare GRC work.
+- [GRC hub home](../): my GRC learning path and healthcare GRC work.
 
 ## Disclaimer
 

@@ -44,7 +44,7 @@ Among other things, the proposal would:
 - Require **vulnerability scanning** every 6 months and **penetration testing** every 12 months
 - Require a **compliance audit** at least every 12 months
 
-The MFA requirement ties straight back to the top finding in my [phishing investigation](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/blob/main/GRC-Labs/Analysis-After-It-Happens/Lab-002-Phishing-Investigation.md).
+The MFA requirement ties straight back to the top finding in my [phishing investigation](../GRC-Labs/Analysis-After-It-Happens/Lab-002-Phishing-Investigation.md).
 
 > **Note:** a lot of this list lines up with what I already know. The asset inventory requirement is my ServiceNow Data Foundations (CIS-DF) cert, vulnerability scanning is my Vulnerability Response (CIS-VR) cert, and the risk analysis is CRISC. Good to bring up with a healthcare mentor.
 
@@ -54,8 +54,8 @@ The MFA requirement ties straight back to the top finding in my [phishing invest
 
 | HIPAA Security Rule | NIST 800-53 | Where I've worked on it | Next step |
 |---|---|---|---|
-| Access control | AC-2, AC-3, AC-6 | Azure RBAC labs, CyberArk PAM track | Finish the [CyberArk PAM labs](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/Forward-Deployed-Identity-Security/CyberArk-PAM) and GRC Playground [Lab 03: IAM Policy Audits](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/GRC-Labs/Engineering-Before-It-Happens/03-IAM-Policy-Audits) |
-| Person or entity authentication | IA-2 | Entra Security Defaults lab (MFA) | GRC Playground [Lab 04: MFA for Privileged Accounts](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/GRC-Labs/Engineering-Before-It-Happens/04-MFA-for-Privileged-Accounts) and the M365 Conditional Access lab |
+| Access control | AC-2, AC-3, AC-6 | Azure RBAC labs, CyberArk PAM track | Finish the [CyberArk PAM labs](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/Forward-Deployed-Identity-Security/CyberArk-PAM) and GRC Playground [Lab 03: IAM Policy Audits](../GRC-Labs/Engineering-Before-It-Happens/03-IAM-Policy-Audits) |
+| Person or entity authentication | IA-2 | Entra Security Defaults lab (MFA) | GRC Playground [Lab 04: MFA for Privileged Accounts](../GRC-Labs/Engineering-Before-It-Happens/04-MFA-for-Privileged-Accounts) and the M365 Conditional Access lab |
 | Audit controls | AU-2 | ServiceNow SecOps | Build an audit log review in my ServiceNow PDI |
 | Security awareness training | AT-2 | Phishing investigation, Security-Awareness-Videos | Make a short healthcare-themed awareness video (phishing aimed at clinic staff) |
 | Risk analysis | RA-3 | CRISC, my risk matrix | HIPAA gap assessment of a fictional small clinic, using the 800-66 method |
@@ -78,4 +78,4 @@ The MFA requirement ties straight back to the top finding in my [phishing invest
 - [ ] Read the HHS summary
 - [ ] Read NIST SP 800-66 Rev 2, focusing on the crosswalk tables and risk analysis section
 - [ ] Learn the basics of HITRUST, the other framework healthcare organizations use a lot
-- [ ] Build a HIPAA gap assessment of a fictional small clinic (goes in my [GRC-Labs](https://github.com/atoz-guy/Cybersecurity-Technical-Portfolio/tree/main/GRC-Labs))
+- [ ] Build a HIPAA gap assessment of a fictional small clinic (goes in my [GRC-Labs](../GRC-Labs))
