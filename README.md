@@ -98,7 +98,7 @@ Getting the data right. Cleaning up records with SQL and pandas isn't exciting. 
 
 ## What's coming to this repo
 
-- [ ] NIST CSF gap analysis of a small business (my own store, ATOZ Cyber Labs)
+- [ ] NIST CSF gap analysis of a small business (my own store, AtoZ CyberLabs)
 - [ ] Risk register with likelihood and impact scoring
 - [ ] Sample information security policy set (access control, MFA, acceptable use)
 - [ ] Control mapping: framework requirement to technical control to evidence source
