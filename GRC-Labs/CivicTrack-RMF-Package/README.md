@@ -4,7 +4,7 @@
 
 *This is a training lab from GRC (Governance, Risk and Compliance) Playground. CivicTrack and the people named here are simulated. The lab scenario is theirs. The decisions and reasons are mine.*
 
-**Word version:** [CivicTrack-RMF-Package.docx](CivicTrack-RMF-Package.docx)
+**PDF version:** [CivicTrack-RMF-Package.pdf](CivicTrack-RMF-Package.pdf)
 
 ## Summary
 
