@@ -15,7 +15,7 @@
 | **Reply-To / Return-Path** | Same university address |
 | **Sending server** | 40.107.22.60 (`outbound.protection.outlook.com`) |
 
-Classic credential phishing. A scary account warning, a trusted brand, and a push to log in right away.
+Classic credential phishing. A scary account warning, a trusted brand, and a push to log in right away. 
 
 ## 2. Email header evidence
 
