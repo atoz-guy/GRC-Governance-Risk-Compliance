@@ -1,6 +1,6 @@
 # Risk Matrix
 
-How I score risk in these investigations: **Risk = Likelihood x Impact**, each rated 1 to 5.
+How I score risk in these investigations: **Risk = Likelihood x Impact**, each rated 1 to 5. 
 
 | Likelihood \ Impact | 1 Negligible | 2 Minor | 3 Moderate | 4 Major | 5 Catastrophic |
 |---|---|---|---|---|---|
