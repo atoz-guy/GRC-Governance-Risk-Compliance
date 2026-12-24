@@ -8,7 +8,7 @@
 
 ## Summary
 
-CivicTrack Analytics is an internal incident analytics system used by internal staff and hosted in AWS (Amazon Web Services). I took it through all seven RMF steps, from setting the boundary to monitoring it after approval.
+CivicTrack Analytics is an internal incident analytics system used by internal staff and hosted in AWS (Amazon Web Services). I took it through all seven RMF steps, from setting the boundary to monitoring it after approval. 
 
 | Item | Result |
 |---|---|
