@@ -9,7 +9,7 @@ This repo is where I keep my GRC work: framework notes, risk and compliance exer
 ## What I focus on
 
 - **Frameworks:** NIST CSF, ISO 27001, SOC 2
-- **Risk:** identifying risks, rating them by likelihood and impact, and tracking them in a risk register
+- **Risk:** identifying risks, rating them by likelihood and impact, and tracking them in a risk register 
 - **Compliance:** gap analysis against a framework, control mapping, audit evidence
 - **Policy:** turning a technical rule (for example "MFA is required for all admins") into a written policy someone can be held to
 - **Platform:** ServiceNow Risk and Compliance (IRM), SecOps, Vulnerability Response
