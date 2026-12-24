@@ -6,7 +6,7 @@ This is the GRC engineering side: writing **policy as code**. Instead of a writt
 
 Labs are from [GRC Playground](https://github.com/ashpearce/GRC-Playground), a free hands-on lab series for GRC people. The lab design is theirs. The solutions and write-ups here are mine.
 
-**Tools:** Open Policy Agent (OPA), Rego, Conftest, run from the Linux command line
+**Tools:** Open Policy Agent (OPA), Rego, Conftest, run from the Linux command line 
 
 ---
 
