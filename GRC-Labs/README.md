@@ -2,7 +2,7 @@
 
 GRC work happens on both sides of an incident.
 
-**Related certifications:** ISACA CRISC (exam passed), ServiceNow CIS-RC (Risk and Compliance), ISACA CISM and CISA (booking next)
+**Related certifications:** ISACA CRISC (exam passed), ServiceNow CIS-RC (Risk and Compliance), ISACA CISM and CISA (booking next) 
 
 | Folder | When | What it does |
 |---|---|---|
