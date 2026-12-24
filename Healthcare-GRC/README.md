@@ -8,7 +8,7 @@
 
 **HIPAA** protects patient health information. For security work, the part that matters most is the **HIPAA Security Rule**, which covers electronic health information (ePHI).
 
-The Security Rule is built on three kinds of safeguards:
+The Security Rule is built on three kinds of safeguards: 
 
 | Safeguard | What it means | Example |
 |---|---|---|
